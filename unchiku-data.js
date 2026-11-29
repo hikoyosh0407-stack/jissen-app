@@ -24,6 +24,10 @@ const UNCHIKU = [
   "p": "02_Research/うんちくDB/I lost my wallet と I have lost my wallet の違い——今もないかどうか"
  },
  {
+  "t": "If I were の were は例外ではない——昔の形を最後まで守った正統派",
+  "p": "02_Research/うんちくDB/If I were の were は例外ではない——昔の形を最後まで守った正統派"
+ },
+ {
   "t": "Shall we dance? は「私たちは踊る運命ですか？」——shall の本質は神の運命",
   "p": "02_Research/うんちくDB/Shall we dance? は「私たちは踊る運命ですか？」——shall の本質は神の運命"
  },
@@ -70,6 +74,10 @@ const UNCHIKU = [
  {
   "t": "must に過去形がないのは、must がもともと過去形だったから",
   "p": "02_Research/うんちくDB/must に過去形がないのは、must がもともと過去形だったから"
+ },
+ {
+  "t": "went はもともと別の動詞 wend の過去形——go・good・bad の「補充法」",
+  "p": "02_Research/うんちくDB/went はもともと別の動詞 wend の過去形——go・good・bad の「補充法」"
  },
  {
   "t": "「capital（首都・大文字）」と日本語の「首都」の共通点は「頭」",
@@ -472,6 +480,10 @@ const UNCHIKU = [
   "p": "02_Research/うんちくDB/ピアノの正式名称は「ピアノ・エ・フォルテ」——「弱い」という部分だけが残った"
  },
  {
+  "t": "フランス語は「事実だと思うか」で動詞の形が変わる——昔の英語もそうだった",
+  "p": "02_Research/うんちくDB/フランス語は「事実だと思うか」で動詞の形が変わる——昔の英語もそうだった"
+ },
+ {
   "t": "フランス語は蝶と蛾を区別しない",
   "p": "02_Research/うんちくDB/フランス語は蝶と蛾を区別しない"
  },
@@ -558,6 +570,14 @@ const UNCHIKU = [
  {
   "t": "人類が「服」を着始めた年代の特定方法",
   "p": "02_Research/うんちくDB/人類が「服」を着始めた年代の特定方法"
+ },
+ {
+  "t": "仮定法の「法」は方法ではない——subjunctive mood は「下につなぐ気分」",
+  "p": "02_Research/うんちくDB/仮定法の「法」は方法ではない——subjunctive mood は「下につなぐ気分」"
+ },
+ {
+  "t": "仮定法の目印は if ではなく助動詞の過去形——would have won を見たら「負けた」",
+  "p": "02_Research/うんちくDB/仮定法の目印は if ではなく助動詞の過去形——would have won を見たら「負けた」"
  },
  {
   "t": "仮定法過去でなぜ「過去形」を使うのか——pastはpassedの意味",
